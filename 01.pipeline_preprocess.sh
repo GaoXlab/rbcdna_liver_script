@@ -1,11 +1,10 @@
 if [ "$GENOME_TYPE" = "hg38" ]
 then
-  GENOME_DIR=/mnt/sfs-genome/hg38
+  GENOME_DIR=/mnt/sfs-genome/GRCh38
   GENOME_NAME=GRCh38
   GENOME_BLACKLIST_NAME=hg38
   BAM_EXT=nodup.bam
   Q30_EXT=nodup.q30.bam
-  TDF_EXT=nodup.q30.tdf
   CORES=30
 else
   GENOME_DIR=/mnt/sfs-genome/mm10
@@ -13,7 +12,6 @@ else
   GENOME_BLACKLIST_NAME=mm10
   BAM_EXT=mm10.nodup.bam
   Q30_EXT=mm10.nodup.q30.bam
-  TDF_EXT=mm10.nodup.q30.tdf
   CORES=30
 fi
 
@@ -99,20 +97,6 @@ else
   echo "[Skip] .nodup.q30.bam"
 fi
 
-createTDF() {
-    if [ ! -f "$SAMPLE_NAME"."$TDF_EXT" -a ! -f "$SAMPLE_NAME"."$TDF_EXT".gz ]
-    then
-      echo "[Running] igvtools (nodup.q30.tdf)"
-      igvtools count --pairs -z 10 -w 5 "$SAMPLE_NAME"."$Q30_EXT" "$SAMPLE_NAME".tmp."$TDF_EXT" "${GENOME_DIR}/${GENOME_NAME}.chrom.sizes" > /dev/null 2>&1 \
-      && mv "$SAMPLE_NAME".tmp."$TDF_EXT" "$SAMPLE_NAME"."$TDF_EXT" && echo '[Finish] .tdf'
-      gzip "$SAMPLE_NAME"."$TDF_EXT"
-    else
-      echo "[Skip] .nodup.q30.tdf"
-    fi
-}
-
-createTDF &
-
 if [ ! -f "$SAMPLE_NAME".nodup.q30.bg ]
 then
   echo "[Running] bedtools genomecov"
@@ -162,29 +146,5 @@ then
   head contamination/"$SAMPLE_NAME.un.fa" -n 100000|blastn -query - -db "/DATA/nt" -outfmt '6 staxids sscinames stitle qseqid sseqid sstart send pident length mismatch gapopen qstart qend evalue bitscore qcovs' -evalue 1e-10 -max_target_seqs 1 -out contamination/"$SAMPLE_NAME.un.100000.out" -num_threads "$CORES" > logging/"$SAMPLE_NAME".blastn.log 2>&1
   echo -e $SAMPLE_NAME"\t"$(less contamination/$SAMPLE_NAME.un.100000.out|awk -F "\t" '{a[$3]++}END{for( i in a){print i,a[i] | "sort -nrk 2"}}' |head)"\n" > contamination/$SAMPLE_NAME.out.single
 fi
-
-# only mouse need down-sampling to 8m
-if [ "$GENOME_TYPE" != "hg38" ]
-then
-  reads=8000000
-
-  if [ ! -f "$SAMPLE_NAME".8m."$Q30_EXT" ]
-  then
-    echo '[Running] Downsampling'
-    proportion=`echo "scale=10; $reads / $alignment_nqbam" | bc`
-    echo "8m : ${SAMPLE_NAME} : ${alignment_nqbam} : ${proportion}"
-
-    if [ $(echo "$proportion > 1" | bc) -eq 1 ]
-    then
-      cp "$SAMPLE_NAME"."$Q30_EXT"  "$SAMPLE_NAME".8m."$Q30_EXT"
-    else
-      picard-tools DownsampleSam I="$SAMPLE_NAME"."$Q30_EXT" O=./"$SAMPLE_NAME".8m."$Q30_EXT".tmp TMP_DIR=./tmp P=$proportion R=0 > /dev/null 2>&1 \
-      && mv "$SAMPLE_NAME".8m."$Q30_EXT".tmp "$SAMPLE_NAME".8m."$Q30_EXT"
-    fi
-  else
-    echo "[Skip] .8m.nodup.q30.bam"
-  fi
-fi
-
 
 wait

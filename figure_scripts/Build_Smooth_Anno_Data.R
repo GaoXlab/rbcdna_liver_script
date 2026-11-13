@@ -19,8 +19,8 @@ control_info <- fread("./Human_model/modelData/sampleinfo.hcc.txt", data.table =
 trn_ids <- scan("./Human_model/modelData/hcc.trn.ids.txt", what = character(), quiet = TRUE)
 control_ids <- as.character(control_info$Sample[control_info$target == 0 & control_info$Sample %in% trn_ids])
 stopifnot(length(control_ids) > 0L, !anyDuplicated(control_ids))
-profile_sources <- c("./Figures/HCC_used.1000kb_copyNumbersSmooth.txt",
-                     "./Figures/HCC_used.100kb_copyNumbersSmooth.txt")
+profile_sources <- c("./Figures/Discovery.1000kb_copyNumbersSmooth.txt", "./Figures/Discovery.100kb_copyNumbersSmooth.txt")
+
 read_control_profile <- function(file) {
   d <- fread(file, data.table = FALSE, check.names = FALSE)
   sample_columns <- setdiff(names(d), c("feature", "chromosome", "start", "end"))
