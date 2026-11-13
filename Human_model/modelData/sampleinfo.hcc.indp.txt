@@ -1,0 +1,73 @@
+Sample	Group	SubGroup	stage	target
+GLRHCC0036	HCC	HCC	II	1
+GLRHCC0041	HCC	HCC	IA	1
+GLRHCC0025	HCC	HCC		1
+GLRHCC0075	HCC	HCC	II	1
+GLRHCC0043	HCC	HCC	II	1
+GLRHCC0031	HCC	HCC		1
+GLRHCC0088	HCC	HCC		1
+GLRHCC0063	HCC	HCC	IB	1
+GLRHCC0038	HCC	HCC	IB	1
+GLRHCC0205	HCC	HCC	IB	1
+GLRHCC0206	HCC	HCC	IB	1
+GLRHCC0094	HCC	HCC	IB	1
+GLRHCC0087	HCC	HCC	IB	1
+GLRHCC0052	HCC	HCC	IA	1
+GLRHCC0059	HCC	HCC	II	1
+GLRHCC0154	HCC	HCC	IB	1
+GLRHCC0159	HCC	HCC	IB	1
+GLRHCC0162	HCC	HCC	IB	1
+GLRHCC0207	HCC	HCC	IB	1
+GLRHCC0208	HCC	HCC	IB	1
+GLRHCC0210	HCC	HCC	IVA	1
+GLRHCC0007	HCC	HCC	II	1
+GLRHCC0108	HCC	HCC	II	1
+GLRHCC0204	HCC	HCC	II	1
+GLRHCC0209	HCC	HCC	IA	1
+GLRHCC0056	HCC	HCC	IB	1
+GLRHCC0138	HCC	HCC	IVB	1
+GLRHCC0047	HCC	HCC	II	1
+GLRHCC0040	HCC	HCC		1
+GLRHCC0139	HCC	HCC	IB	1
+GLRHCC0100	HCC	HCC		1
+GLRHCC0109	HCC	HCC	IB	1
+GLRHD0553	Ctrl	Non-HCC disease control	HD	0
+GLRHD1417	Ctrl	Non-HCC disease control	HD	0
+GLRHD0437	Ctrl	Non-HCC disease control	HD	0
+GLRHD0351	Ctrl	Non-HCC disease control	HD	0
+GLRHD0590	Ctrl	Non-HCC disease control	HD	0
+GLRHD0386	Ctrl	Non-HCC disease control	HD	0
+GLRHD0431	Ctrl	Non-HCC disease control	HD	0
+GLRHD0381	Ctrl	Non-HCC disease control	HD	0
+GLRHD0475	Ctrl	Non-HCC disease control	HD	0
+GLRHD0491	Ctrl	Non-HCC disease control	HD	0
+GLRHD0447	Ctrl	Non-HCC disease control	HD	0
+GLRHD1418	Ctrl	Non-HCC disease control	HD	0
+GLRHD0470	Ctrl	Non-HCC disease control	HD	0
+GLRHD0593	Ctrl	Non-HCC disease control	HD	0
+GLRHD1419	Ctrl	Non-HCC disease control	HD	0
+GLRHD0513	Ctrl	Non-HCC disease control	HD	0
+GLRHD0517	Ctrl	Non-HCC disease control	HD	0
+GLRHD0598	Ctrl	Non-HCC disease control	HD	0
+GLRHD0599	Ctrl	Non-HCC disease control	HD	0
+GLRHD0366	Ctrl	Non-HCC disease control	HD	0
+GLRHD0428	Ctrl	Non-HCC disease control	HD	0
+GLRHD0543	Ctrl	Non-HCC disease control	HD	0
+GLRHD0516	Ctrl	Non-HCC disease control	HD	0
+GLRHD0422	Ctrl	Non-HCC disease control	HD	0
+GLRHD0488	Ctrl	Non-HCC disease control	HD	0
+GLRHD0347	Ctrl	Non-HCC disease control	HD	0
+GLRHD0484	Ctrl	Non-HCC disease control	HD	0
+GLRHD0364	Ctrl	High-risk non-HCC control	HR	0
+GLRHD0546	Ctrl	High-risk non-HCC control	HR	0
+GLRHD0551	Ctrl	High-risk non-HCC control	HR	0
+GLRHD0414	Ctrl	High-risk non-HCC control	HR	0
+GLRHD0528	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1376	Ctrl	High-risk non-HCC control	HR	0
+GLRHD0550	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1377	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1378	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1379	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1380	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1381	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1382	Ctrl	High-risk non-HCC control	HR	0

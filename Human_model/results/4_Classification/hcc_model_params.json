@@ -1,0 +1,6 @@
+{
+  "combination_id": "PCA_LASSO[lr+xgbm]",
+  "top_feature": 400,
+  "n_pcas": 10,
+  "oof_auc": 0.9105032083755488
+}

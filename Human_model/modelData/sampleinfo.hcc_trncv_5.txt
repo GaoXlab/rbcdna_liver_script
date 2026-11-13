@@ -1,0 +1,316 @@
+Sample	Group	SubGroup	stage	target
+GLRHCC0117	HCC	HCC	II	1
+GLRHCC0113	HCC	HCC	I	1
+GLRHCC0065	HCC	HCC	II	1
+GLRHCC0120	HCC	HCC	II	1
+GLRHCC0010	HCC	HCC	II	1
+GLRHCC0039	HCC	HCC	I	1
+GLRHCC0033	HCC	HCC	II	1
+GLRHCC0022	HCC	HCC	III/IV	1
+GLRHCC0053	HCC	HCC	III/IV	1
+GLRHCC0101	HCC	HCC	III/IV	1
+GLRHCC0005	HCC	HCC	III/IV	1
+GLRHCC0140	HCC	HCC	I	1
+GLRHCC0032	HCC	HCC	I	1
+GLRHCC0021	HCC	HCC	I	1
+GLRHCC0078	HCC	HCC	I	1
+GLRHCC0048	HCC	HCC	III/IV	1
+GLRHCC0081	HCC	HCC	III/IV	1
+GLRHCC0136	HCC	HCC	II	1
+GLRHCC0119	HCC	HCC	I	1
+GLRHCC0067	HCC	HCC	I	1
+GLRHCC0062	HCC	HCC	III/IV	1
+GLRHCC0030	HCC	HCC	I	1
+GLRHCC0026	HCC	HCC	II	1
+GLRHCC0014	HCC	HCC	I	1
+GLRHCC0107	HCC	HCC	II	1
+GLRHCC0188	HCC	HCC	I	1
+GLRHCC0093	HCC	HCC	II	1
+GLRHCC0134	HCC	HCC	II	1
+GLRHCC0004	HCC	HCC	I	1
+GLRHCC0096	HCC	HCC	II	1
+GLRHCC0124	HCC	HCC	II	1
+GLRHCC0017	HCC	HCC	II	1
+GLRHCC0076	HCC	HCC	I	1
+GLRHCC0013	HCC	HCC	I	1
+GLRHCC0097	HCC	HCC	I	1
+GLRHCC0189	HCC	HCC	I	1
+GLRHCC0008	HCC	HCC	II	1
+GLRHCC0143	HCC	HCC	III/IV	1
+GLRHCC0045	HCC	HCC	II	1
+GLRHCC0002	HCC	HCC	II	1
+GLRHCC0095	HCC	HCC	II	1
+GLRHCC0201	HCC	HCC	III/IV	1
+GLRHCC0191	HCC	HCC	I	1
+GLRHCC0179	HCC	HCC	II	1
+GLRHCC0180	HCC	HCC	II	1
+GLRHCC0181	HCC	HCC	II	1
+GLRHCC0190	HCC	HCC	I	1
+GLRHCC0070	HCC	HCC	I	1
+GLRHCC0098	HCC	HCC	I	1
+GLRHCC0112	HCC	HCC	I	1
+GLRHCC0016	HCC	HCC	II	1
+GLRHCC0111	HCC	HCC	I	1
+GLRHCC0012	HCC	HCC	I	1
+GLRHCC0006	HCC	HCC	I	1
+GLRHCC0068	HCC	HCC	II	1
+GLRHCC0104	HCC	HCC	II	1
+GLRHCC0003	HCC	HCC	I	1
+GLRHCC0121	HCC	HCC	II	1
+GLRHCC0142	HCC	HCC	III/IV	1
+GLRHCC0085	HCC	HCC	I	1
+GLRHCC0061	HCC	HCC	II	1
+GLRHCC0125	HCC	HCC	I	1
+GLRHCC0055	HCC	HCC	I	1
+GLRHCC0129	HCC	HCC	I	1
+GLRHCC0118	HCC	HCC	I	1
+GLRHCC0018	HCC	HCC	I	1
+GLRHCC0051	HCC	HCC	II	1
+GLRHCC0110	HCC	HCC	I	1
+GLRHCC0102	HCC	HCC	III/IV	1
+GLRHCC0029	HCC	HCC	I	1
+GLRHCC0128	HCC	HCC	II	1
+GLRHCC0037	HCC	HCC	I	1
+GLRHCC0082	HCC	HCC	II	1
+GLRHCC0019	HCC	HCC	I	1
+GLRHCC0071	HCC	HCC	II	1
+GLRHCC0027	HCC	HCC	I	1
+GLRHCC0028	HCC	HCC	I	1
+GLRHCC0024	HCC	HCC	I	1
+GLRHCC0050	HCC	HCC	I	1
+GLRHCC0080	HCC	HCC	I	1
+GLRHCC0046	HCC	HCC	I	1
+GLRHCC0073	HCC	HCC	II	1
+GLRHCC0135	HCC	HCC	II	1
+GLRHCC0074	HCC	HCC	II	1
+GLRHCC0020	HCC	HCC	I	1
+GLRHCC0090	HCC	HCC	I	1
+GLRHCC0054	HCC	HCC	I	1
+GLRHCC0034	HCC	HCC	I	1
+GLRHCC0145	HCC	HCC	I	1
+GLRHCC0146	HCC	HCC	I	1
+GLRHCC0148	HCC	HCC	I	1
+GLRHCC0149	HCC	HCC	II	1
+GLRHCC0150	HCC	HCC	II	1
+GLRHCC0151	HCC	HCC	II	1
+GLRHCC0152	HCC	HCC	I	1
+GLRHCC0153	HCC	HCC	II	1
+GLRHCC0155	HCC	HCC	II	1
+GLRHCC0156	HCC	HCC	II	1
+GLRHCC0157	HCC	HCC	I	1
+GLRHCC0158	HCC	HCC	II	1
+GLRHCC0160	HCC	HCC	I	1
+GLRHCC0163	HCC	HCC	II	1
+GLRHCC0167	HCC	HCC	I	1
+GLRHCC0168	HCC	HCC	I	1
+GLRHCC0169	HCC	HCC	I	1
+GLRHCC0170	HCC	HCC	I	1
+GLRHCC0172	HCC	HCC	II	1
+GLRHCC0173	HCC	HCC	II	1
+GLRHCC0174	HCC	HCC	II	1
+GLRHCC0175	HCC	HCC	II	1
+GLRHCC0177	HCC	HCC	II	1
+GLRHCC0178	HCC	HCC	I	1
+GLRHCC0123	HCC	HCC	III/IV	1
+GLRHCC0182	HCC	HCC	II	1
+GLRHCC0195	HCC	HCC	III/IV	1
+GLRHCC0196	HCC	HCC	III/IV	1
+GLRHCC0202	HCC	HCC	III/IV	1
+GLRHCC0197	HCC	HCC	III/IV	1
+GLRHCC0198	HCC	HCC	III/IV	1
+GLRHCC0183	HCC	HCC	II	1
+GLRHCC0192	HCC	HCC	I	1
+GLRHCC0184	HCC	HCC	II	1
+GLRHCC0193	HCC	HCC	I	1
+GLRHCC0185	HCC	HCC	II	1
+GLRHCC0194	HCC	HCC	I	1
+GLRHCC0200	HCC	HCC	III/IV	1
+GLRHCC0203	HCC	HCC	III/IV	1
+GLRHCC0186	HCC	HCC	II	1
+GLRHCC0199	HCC	HCC	III/IV	1
+GLRHD1344	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1345	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1346	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1347	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1348	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1349	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1350	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1351	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1352	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1353	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1354	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1355	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1356	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1357	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1358	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1359	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1360	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1361	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1362	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1363	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1364	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1365	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1366	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1367	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1368	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1369	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1370	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1371	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1372	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1373	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1374	Ctrl	High-risk non-HCC control	HR	0
+GLRHD1375	Ctrl	High-risk non-HCC control	HR	0
+GLRHD0037	Ctrl	Non-HCC disease control	HD	0
+GLRHD1396	Ctrl	Non-HCC disease control	HD	0
+GLRHD1383	Ctrl	Non-HCC disease control	HD	0
+GLRHD1384	Ctrl	Non-HCC disease control	HD	0
+GLRHD1385	Ctrl	Non-HCC disease control	HD	0
+GLRHD1386	Ctrl	Non-HCC disease control	HD	0
+GLRHD1397	Ctrl	Non-HCC disease control	HD	0
+GLRHD0182	Ctrl	Non-HCC disease control	HD	0
+GLRHD0193	Ctrl	Non-HCC disease control	HD	0
+GLRHD1398	Ctrl	Non-HCC disease control	HD	0
+GLRHD1387	Ctrl	Non-HCC disease control	HD	0
+GLRHD0207	Ctrl	Non-HCC disease control	HD	0
+GLRHD0212	Ctrl	Non-HCC disease control	HD	0
+GLRHD1399	Ctrl	Non-HCC disease control	HD	0
+GLRHD1388	Ctrl	Non-HCC disease control	HD	0
+GLRHD1400	Ctrl	Non-HCC disease control	HD	0
+GLRHD1401	Ctrl	Non-HCC disease control	HD	0
+GLRHD1402	Ctrl	Non-HCC disease control	HD	0
+GLRHD1403	Ctrl	Non-HCC disease control	HD	0
+GLRHD1389	Ctrl	Non-HCC disease control	HD	0
+GLRHD0379	Ctrl	Non-HCC disease control	HD	0
+GLRHD1390	Ctrl	Non-HCC disease control	HD	0
+GLRHD0554	Ctrl	Non-HCC disease control	HD	0
+GLRHD0480	Ctrl	Non-HCC disease control	HD	0
+GLRHD0365	Ctrl	Non-HCC disease control	HD	0
+GLRHD0369	Ctrl	Non-HCC disease control	HD	0
+GLRHD1404	Ctrl	Non-HCC disease control	HD	0
+GLRHD0421	Ctrl	Non-HCC disease control	HD	0
+GLRHD0394	Ctrl	Non-HCC disease control	HD	0
+GLRHD0424	Ctrl	Non-HCC disease control	HD	0
+GLRHD0402	Ctrl	Non-HCC disease control	HD	0
+GLRHD1405	Ctrl	Non-HCC disease control	HD	0
+GLRHD0476	Ctrl	Non-HCC disease control	HD	0
+GLRHD0555	Ctrl	Non-HCC disease control	HD	0
+GLRHD1406	Ctrl	Non-HCC disease control	HD	0
+GLRHD0465	Ctrl	Non-HCC disease control	HD	0
+GLRHD0430	Ctrl	Non-HCC disease control	HD	0
+GLRHD0490	Ctrl	Non-HCC disease control	HD	0
+GLRHD0557	Ctrl	Non-HCC disease control	HD	0
+GLRHD1416	Ctrl	Non-HCC disease control	HD	0
+GLRHD0362	Ctrl	Non-HCC disease control	HD	0
+GLRHD0398	Ctrl	Non-HCC disease control	HD	0
+GLRHD0455	Ctrl	Non-HCC disease control	HD	0
+GLRHD0340	Ctrl	Non-HCC disease control	HD	0
+GLRHD0496	Ctrl	Non-HCC disease control	HD	0
+GLRHD0333	Ctrl	Non-HCC disease control	HD	0
+GLRHD0559	Ctrl	Non-HCC disease control	HD	0
+GLRHD0560	Ctrl	Non-HCC disease control	HD	0
+GLRHD0438	Ctrl	Non-HCC disease control	HD	0
+GLRHD0375	Ctrl	Non-HCC disease control	HD	0
+GLRHD1391	Ctrl	Non-HCC disease control	HD	0
+GLRHD0460	Ctrl	Non-HCC disease control	HD	0
+GLRHD0337	Ctrl	Non-HCC disease control	HD	0
+GLRHD0562	Ctrl	Non-HCC disease control	HD	0
+GLRHD1392	Ctrl	Non-HCC disease control	HD	0
+GLRHD0336	Ctrl	Non-HCC disease control	HD	0
+GLRHD0515	Ctrl	Non-HCC disease control	HD	0
+GLRHD0408	Ctrl	Non-HCC disease control	HD	0
+GLRHD1407	Ctrl	Non-HCC disease control	HD	0
+GLRHD0378	Ctrl	Non-HCC disease control	HD	0
+GLRHD1408	Ctrl	Non-HCC disease control	HD	0
+GLRHD0473	Ctrl	Non-HCC disease control	HD	0
+GLRHD0479	Ctrl	Non-HCC disease control	HD	0
+GLRHD0343	Ctrl	Non-HCC disease control	HD	0
+GLRHD0510	Ctrl	Non-HCC disease control	HD	0
+GLRHD0334	Ctrl	Non-HCC disease control	HD	0
+GLRHD0565	Ctrl	Non-HCC disease control	HD	0
+GLRHD0432	Ctrl	Non-HCC disease control	HD	0
+GLRHD0507	Ctrl	Non-HCC disease control	HD	0
+GLRHD0416	Ctrl	Non-HCC disease control	HD	0
+GLRHD0499	Ctrl	Non-HCC disease control	HD	0
+GLRHD0342	Ctrl	Non-HCC disease control	HD	0
+GLRHD0566	Ctrl	Non-HCC disease control	HD	0
+GLRHD0357	Ctrl	Non-HCC disease control	HD	0
+GLRHD0519	Ctrl	Non-HCC disease control	HD	0
+GLRHD0568	Ctrl	Non-HCC disease control	HD	0
+GLRHD0403	Ctrl	Non-HCC disease control	HD	0
+GLRHD0569	Ctrl	Non-HCC disease control	HD	0
+GLRHD0374	Ctrl	Non-HCC disease control	HD	0
+GLRHD1409	Ctrl	Non-HCC disease control	HD	0
+GLRHD1410	Ctrl	Non-HCC disease control	HD	0
+GLRHD1393	Ctrl	Non-HCC disease control	HD	0
+GLRHD0474	Ctrl	Non-HCC disease control	HD	0
+GLRHD1411	Ctrl	Non-HCC disease control	HD	0
+GLRHD0399	Ctrl	Non-HCC disease control	HD	0
+GLRHD1412	Ctrl	Non-HCC disease control	HD	0
+GLRHD0349	Ctrl	Non-HCC disease control	HD	0
+GLRHD1394	Ctrl	Non-HCC disease control	HD	0
+GLRHD1413	Ctrl	Non-HCC disease control	HD	0
+GLRHD1414	Ctrl	Non-HCC disease control	HD	0
+GLRHD0360	Ctrl	Non-HCC disease control	HD	0
+GLRHD0341	Ctrl	Non-HCC disease control	HD	0
+GLRHD0385	Ctrl	Non-HCC disease control	HD	0
+GLRHD0514	Ctrl	Non-HCC disease control	HD	0
+GLRHD0500	Ctrl	Non-HCC disease control	HD	0
+GLRHD0458	Ctrl	Non-HCC disease control	HD	0
+GLRHD0579	Ctrl	Non-HCC disease control	HD	0
+GLRHD0427	Ctrl	Non-HCC disease control	HD	0
+GLRHD0459	Ctrl	Non-HCC disease control	HD	0
+GLRHD0495	Ctrl	Non-HCC disease control	HD	0
+GLRHD0511	Ctrl	Non-HCC disease control	HD	0
+GLRHD0395	Ctrl	Non-HCC disease control	HD	0
+GLRHD0339	Ctrl	Non-HCC disease control	HD	0
+GLRHD0377	Ctrl	Non-HCC disease control	HD	0
+GLRHD0335	Ctrl	Non-HCC disease control	HD	0
+GLRHD0539	Ctrl	Non-HCC disease control	HD	0
+GLRHD0505	Ctrl	Non-HCC disease control	HD	0
+GLRHD0572	Ctrl	Non-HCC disease control	HD	0
+GLRHD0508	Ctrl	Non-HCC disease control	HD	0
+GLRHD0573	Ctrl	Non-HCC disease control	HD	0
+GLRHD0574	Ctrl	Non-HCC disease control	HD	0
+GLRHD0518	Ctrl	Non-HCC disease control	HD	0
+GLRHD0575	Ctrl	Non-HCC disease control	HD	0
+GLRHD0540	Ctrl	Non-HCC disease control	HD	0
+GLRHD0361	Ctrl	Non-HCC disease control	HD	0
+GLRHD0532	Ctrl	Non-HCC disease control	HD	0
+GLRHD0487	Ctrl	Non-HCC disease control	HD	0
+GLRHD0372	Ctrl	Non-HCC disease control	HD	0
+GLRHD0354	Ctrl	Non-HCC disease control	HD	0
+GLRHD0586	Ctrl	Non-HCC disease control	HD	0
+GLRHD0466	Ctrl	Non-HCC disease control	HD	0
+GLRHD0587	Ctrl	Non-HCC disease control	HD	0
+GLRHD0544	Ctrl	Non-HCC disease control	HD	0
+GLRHD0449	Ctrl	Non-HCC disease control	HD	0
+GLRHD0442	Ctrl	Non-HCC disease control	HD	0
+GLRHD0346	Ctrl	Non-HCC disease control	HD	0
+GLRHD0411	Ctrl	Non-HCC disease control	HD	0
+GLRHD0419	Ctrl	Non-HCC disease control	HD	0
+GLRHD0368	Ctrl	Non-HCC disease control	HD	0
+GLRHD0584	Ctrl	Non-HCC disease control	HD	0
+GLRHD0585	Ctrl	Non-HCC disease control	HD	0
+GLRHD0400	Ctrl	Non-HCC disease control	HD	0
+GLRHD0588	Ctrl	Non-HCC disease control	HD	0
+GLRHD0409	Ctrl	Non-HCC disease control	HD	0
+GLRHD0383	Ctrl	Non-HCC disease control	HD	0
+GLRHD0348	Ctrl	Non-HCC disease control	HD	0
+GLRHD0534	Ctrl	Non-HCC disease control	HD	0
+GLRHD0512	Ctrl	Non-HCC disease control	HD	0
+GLRHD0492	Ctrl	Non-HCC disease control	HD	0
+GLRHD0345	Ctrl	Non-HCC disease control	HD	0
+GLRHD0494	Ctrl	Non-HCC disease control	HD	0
+GLRHD0396	Ctrl	Non-HCC disease control	HD	0
+GLRHD0456	Ctrl	Non-HCC disease control	HD	0
+GLRHD0571	Ctrl	Non-HCC disease control	HD	0
+GLRHD1395	Ctrl	Non-HCC disease control	HD	0
+GLRHD0521	Ctrl	Non-HCC disease control	HD	0
+GLRHD0358	Ctrl	Non-HCC disease control	HD	0
+GLRHD1415	Ctrl	Non-HCC disease control	HD	0
+GLRHCC0086	HCC	HCC	II	1
+GLRHCC0114	HCC	HCC	II	1
+GLRHCC0116	HCC	HCC	II	1
+GLRHCC0144	HCC	HCC	III/IV	1
+GLRHCC0187	HCC	HCC	II	1
+GLRHCC0049	HCC	HCC	III/IV	1

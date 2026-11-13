@@ -1,0 +1,82 @@
+{
+  "status": "INDEPENDENT_72_PREDICTIONS_VERIFIED",
+  "time": "2026-11-02T00:29:25.673493+08:00",
+  "job_id": "10505504",
+  "sacct": "10505504|hcc_ind_predict|COMPLETED|0:0|00:00:48|2026-11-02T00:28:06|2026-11-02T00:28:54|8|16G||intel137\n10505504.batch|batch|COMPLETED|0:0|00:00:48|2026-11-02T00:28:06|2026-11-02T00:28:54|8||370848K|intel137\n10505504.extern|extern|COMPLETED|0:0|00:00:48|2026-11-02T00:28:06|2026-11-02T00:28:54|8|||intel137\n",
+  "samples": 72,
+  "hcc": 32,
+  "non_hcc": 40,
+  "missing_or_duplicate_samples": 0,
+  "overlap_with_training_or_test": 0,
+  "input_features": 400,
+  "PCs": 10,
+  "branches": {
+    "lr": {
+      "input_features": 400,
+      "PCs": 10,
+      "training_samples_still": 220
+    },
+    "xgbm": {
+      "input_features": 400,
+      "PCs": 10,
+      "training_samples_still": 220
+    }
+  },
+  "AUC": 0.8953125,
+  "report_and_saved_csv_auc_match": true,
+  "model_reload_predictions_match_saved_to_8_decimals": true,
+  "maximum_probability_rounding_error": 4.95585031129106e-09,
+  "all_threshold_classifications_and_report_fields_match_saved_csv": true,
+  "operating_metrics": {
+    "90%": {
+      "cutoff": 0.65886392,
+      "TP": 24,
+      "FN": 8,
+      "TN": 37,
+      "FP": 3,
+      "sensitivity": 0.75,
+      "specificity": 0.925
+    },
+    "95%": {
+      "cutoff": 0.81096343,
+      "TP": 20,
+      "FN": 12,
+      "TN": 38,
+      "FP": 2,
+      "sensitivity": 0.625,
+      "specificity": 0.95
+    },
+    "98%": {
+      "cutoff": 0.95133464,
+      "TP": 9,
+      "FN": 23,
+      "TN": 39,
+      "FP": 1,
+      "sensitivity": 0.28125,
+      "specificity": 0.975
+    }
+  },
+  "model_file_sha256_unchanged": "1dc20cf2efb53c97927265096d77777bbf3f47a7d7c277516c89d40382b50f80",
+  "models_joblib_hash_unchanged": "a2436173fc2c87701737814f79ce48a0",
+  "cutoffs_unchanged": {
+    "90%": {
+      "threshold": 0.65886392
+    },
+    "95%": {
+      "threshold": 0.81096343
+    },
+    "98%": {
+      "threshold": 0.95133464
+    }
+  },
+  "protected_original_files_unchanged": 103,
+  "output_sha256": {
+    "hcc_prediction_ind.csv": "2bcc75288a739c77237b362f939ae60bafced562faf3cd2e8998545d2f69dc26",
+    "hcc_report_ind.csv": "6f7cc894e80b4724ae1c73cf10f5bacd538eb938abe9f9e346885346508eaf98"
+  },
+  "model_fits": 0,
+  "thresholds_reestimated": false,
+  "code_files_changed": 0,
+  "prediction_file": "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/results/4_Classification/hcc_prediction_ind.csv",
+  "report_file": "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/results/4_Classification/hcc_report_ind.csv"
+}

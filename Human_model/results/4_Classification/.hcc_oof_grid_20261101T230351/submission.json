@@ -1,0 +1,39 @@
+{
+  "job_id": "10495993",
+  "time": "2026-11-01T23:04:22.424525",
+  "scontrol": "JobId=10495993 JobName=hcc_oof_grid UserId=yaoxingyun(1175400429) GroupId=gaoxiaofei(1175400070) MCS_label=N/A Priority=4945 Nice=0 Account=gaoxiaofei QOS=huge JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:16 TimeLimit=UNLIMITED TimeMin=N/A SubmitTime=2026-11-01T23:04:04 EligibleTime=2026-11-01T23:04:04 AccrueTime=2026-11-01T23:04:04 StartTime=2026-11-01T23:04:06 EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-01T23:04:06 Scheduler=Main Partition=intel-sc3 AllocNode:Sid=login05:2452460 ReqNodeList=(null) ExcNodeList=intel[095,175] NodeList=intel003 BatchHost=intel003 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=16G,node=1,billing=8 AllocTRES=cpu=8,mem=16G,node=1,billing=8 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/tmp/sbatch-conda.UE1OUO.sh WorkDir=/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_models StdErr=/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_models/results/4_Classification/hcc_oof_grid.10495993.err StdIn=/dev/null StdOut=/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_models/results/4_Classification/hcc_oof_grid.10495993.out TresPerTask=cpu=8 \n",
+  "sacct": "10495993|hcc_oof_grid|RUNNING|0:0|8|16G|intel-sc3|huge|intel003\n10495993.batch|batch|RUNNING|0:0|8||||intel003\n10495993.extern|extern|RUNNING|0:0|8||||intel003\n",
+  "protected_existing_files_unchanged": true,
+  "scripts_sha256": {
+    "evaluate_oof_grid.py": "972a5111c37c28bcf60f5fd20fe9545724be6a2497427264cdb7df2dc3350937",
+    "run_oof_grid.sh": "e80cac8f2e1e2f8479673b7cef7b85f61b60e6eb5f6512d3b64c438871de1768"
+  },
+  "grid": {
+    "features": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "PC": [
+      "NA",
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "points": 70,
+    "folds": 5,
+    "cohort": "base training 220 only",
+    "test_evaluation": false,
+    "independent_evaluation": false
+  }
+}

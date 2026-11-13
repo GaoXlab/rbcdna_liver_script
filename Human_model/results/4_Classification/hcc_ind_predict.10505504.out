@@ -1,0 +1,5 @@
+Models: ['voting']; features: 400; cohort: ind; n=72
+Frozen cutoffs: {'90%': {'threshold': 0.65886392}, '95%': {'threshold': 0.81096343}, '98%': {'threshold': 0.95133464}}
+Predictions: /storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/results/4_Classification/hcc_prediction_ind.csv
+Report: /storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/results/4_Classification/hcc_report_ind.csv
+Elapsed: 0:00:01.621439

@@ -1,0 +1,119 @@
+{
+  "status": "VERIFIED_WITH_PRECISION_FINDING",
+  "time": "2026-11-02T00:09:41.189519+08:00",
+  "job_id": "10502295",
+  "sacct": "10502295|hcc_step3_top1|COMPLETED|0:0|00:00:16|2026-11-02T00:07:02|2026-11-02T00:07:18|8|16G||intel002\n10502295.batch|batch|COMPLETED|0:0|00:00:16|2026-11-02T00:07:02|2026-11-02T00:07:18|8||208692K|intel002\n10502295.extern|extern|COMPLETED|0:0|00:00:16|2026-11-02T00:07:02|2026-11-02T00:07:18|8|||intel002\n",
+  "backup": "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/scripts/backups/step3.py.before_oof_top1_20261102T000553+0800",
+  "backup_sha256": "93884ddfc063989c6a1c8b9df416ff352d3511edc2cc6644f47086fd2cd34d96",
+  "deployed_step3_sha256": "0dddc2e8a3919c0824c368ae09ee029e245622f85700977b2331d926f29d7c14",
+  "parameters": {
+    "combination_id": "PCA_LASSO[lr+xgbm]",
+    "top_feature": 400,
+    "n_pcas": 10,
+    "oof_auc": 0.9105032083755488
+  },
+  "model_branches": {
+    "lr": {
+      "input_features": 400,
+      "PCs": 10,
+      "fitted_samples": 220,
+      "raw_features_appended": 5
+    },
+    "xgbm": {
+      "input_features": 400,
+      "PCs": 10,
+      "fitted_samples": 220,
+      "raw_features_appended": 5
+    }
+  },
+  "training_data_scaler_means_match_220_training_samples": true,
+  "saved_model_test_predictions_match_csv_to_8_decimals": true,
+  "existing_best_oof_predictions_preserved_to_8_decimals": true,
+  "cohorts": {
+    "OUTER": {
+      "n": 220,
+      "hcc": 94,
+      "non_hcc": 126,
+      "auc": 0.9105032083755488,
+      "operating_metrics": {
+        "90%": {
+          "sens": 0.755,
+          "sens-AA": 0.755,
+          "spec": 0.905
+        },
+        "95%": {
+          "sens": 0.681,
+          "sens-AA": 0.681,
+          "spec": 0.952
+        },
+        "98%": {
+          "sens": 0.543,
+          "sens-AA": 0.543,
+          "spec": 0.984
+        }
+      }
+    },
+    "TEST": {
+      "n": 95,
+      "hcc": 41,
+      "non_hcc": 54,
+      "auc": 0.9327009936766033,
+      "operating_metrics": {
+        "90%": {
+          "sens": 0.854,
+          "sens-AA": 0.854,
+          "spec": 0.926
+        },
+        "95%": {
+          "sens": 0.756,
+          "sens-AA": 0.756,
+          "spec": 0.944
+        },
+        "98%": {
+          "sens": 0.488,
+          "sens-AA": 0.488,
+          "spec": 0.981
+        }
+      }
+    }
+  },
+  "cutoffs_frozen_from_original_oof": true,
+  "independent_predictions_performed": 0,
+  "independent_prediction_outputs": 0,
+  "all_7_expected_outputs_nonempty": true,
+  "protected_existing_files_unchanged": 130,
+  "output_sha256": {
+    "model.hcc.pkl": "fc732d5d89d32bcd3127558ae59c4cf0942d2182842f82a61a84bb1250d96211",
+    "hcc_prediction_outer.csv": "cc0a77529b10e1756f0d73baf5a5b03c198793a8ede8b42046bb8ecf55eb7287",
+    "hcc_prediction_test.csv": "66feb41c8d76c5da03c294be8a12b1f34a807b61a237d5fbeb83d5bc905dc524",
+    "hcc_report_outer.csv": "46218067adf7ca5468be5940f5dbbd77f3c5e4a19a12b060b051800a1ad6c9e2",
+    "hcc_report_test.csv": "6076a9bab66e734ebd52692c973dc3b4f9366b39df6aea61af69a56d368f5efa",
+    "hcc_cutoffs.json": "47d0d737d30f9e8c4de577bac16a466c3efedf0c23f3298ea757b42d23404475",
+    "hcc_model_params.json": "9d8fb271af7936d728d1a69e6a0d311f85086ec67d4c56116c844d9c088fe599"
+  },
+  "precision_findings": [
+    {
+      "cohort": "OUTER",
+      "target_specificity": "90%",
+      "cutoff": 0.6588639215050542,
+      "affected_samples": [
+        {
+          "seqID": "GLRHD0565",
+          "target": 0,
+          "raw_probability": 0.6588639215050542,
+          "csv_probability": 0.65886392
+        }
+      ],
+      "full_precision_metrics": {
+        "sens": 0.755,
+        "sens-AA": 0.755,
+        "spec": 0.905
+      },
+      "metrics_from_saved_8_decimal_csv": {
+        "sens": 0.755,
+        "sens-AA": 0.755,
+        "spec": 0.913
+      }
+    }
+  ]
+}

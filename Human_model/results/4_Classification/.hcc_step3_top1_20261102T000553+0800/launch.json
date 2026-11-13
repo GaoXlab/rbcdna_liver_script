@@ -1,0 +1,31 @@
+{
+  "status": "LAUNCH_STARTED",
+  "time": "2026-11-02T00:07:01.548899+08:00",
+  "command": [
+    "/home/gaoxiaofeiLab/yaoxingyun/.local/bin/sbatch-conda",
+    "lucky",
+    "--wait",
+    "-c",
+    "8",
+    "--mem",
+    "16G",
+    "-p",
+    "intel-sc3",
+    "-q",
+    "huge",
+    "-J",
+    "hcc_step3_top1",
+    "-o",
+    "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/results/4_Classification/hcc_step3_top1.%j.out",
+    "-e",
+    "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/results/4_Classification/hcc_step3_top1.%j.err",
+    "python",
+    "-B",
+    "-u",
+    "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/scripts/step3.py",
+    "hcc",
+    "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model"
+  ],
+  "scope": "Discovery 220 fit and TEST 95 prediction only",
+  "launcher_pid": 2613377
+}

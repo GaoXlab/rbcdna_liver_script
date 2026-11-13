@@ -1,0 +1,29 @@
+{
+  "status": "RENAMED_IND_TO_INDP_VERIFIED",
+  "time": "2026-11-02T08:57:01.820351+08:00",
+  "directory": "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/results/4_Classification",
+  "renamed": [
+    {
+      "old": "hcc_prediction_ind.csv",
+      "new": "hcc_prediction_indp.csv",
+      "sha256": "2bcc75288a739c77237b362f939ae60bafced562faf3cd2e8998545d2f69dc26",
+      "content_unchanged": true
+    },
+    {
+      "old": "hcc_report_ind.csv",
+      "new": "hcc_report_indp.csv",
+      "sha256": "6f7cc894e80b4724ae1c73cf10f5bacd538eb938abe9f9e346885346508eaf98",
+      "content_unchanged": true
+    },
+    {
+      "old": "hcc_report_ind.csv.lock",
+      "new": "hcc_report_indp.csv.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content_unchanged": true
+    }
+  ],
+  "prediction_rows": 72,
+  "report_rows": 1,
+  "model_and_cutoffs_unchanged": true,
+  "code_files_changed": 0
+}

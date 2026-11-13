@@ -10,3 +10,4 @@ __pycache__
 *.swo
 ._*
 .Spotlight-V100
+/figure_scripts/FeatureAnno/refData/hg38lift_genome_100_segments.bed

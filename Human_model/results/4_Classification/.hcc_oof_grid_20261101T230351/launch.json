@@ -1,0 +1,11 @@
+{
+  "status": "LAUNCH_STARTED",
+  "command": [
+    "bash",
+    "scripts/run_oof_grid.sh",
+    "hcc"
+  ],
+  "time": "2026-11-01T23:04:03.981798",
+  "launcher_log": "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_models/results/4_Classification/.hcc_oof_grid_20261101T230351/launcher.log",
+  "launcher_pid": 2452460
+}

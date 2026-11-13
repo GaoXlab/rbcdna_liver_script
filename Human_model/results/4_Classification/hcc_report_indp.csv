@@ -1,0 +1,2 @@
+type,AUC,AUC-ALL,AUC-AA,90%.sens,90%.sens-AA,90%.spec,95%.sens,95%.sens-AA,95%.spec,98%.sens,98%.sens-AA,98%.spec
+ind,0.895312,0.895312,0.895312,0.75,0.75,0.925,0.625,0.625,0.95,0.281,0.281,0.975

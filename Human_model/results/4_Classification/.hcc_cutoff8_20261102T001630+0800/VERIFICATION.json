@@ -1,0 +1,71 @@
+{
+  "status": "CUTOFF_8_DECIMALS_VERIFIED",
+  "time": "20261102T001630+0800",
+  "backup_directory": "/storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_model/results/4_Classification/.hcc_cutoff8_20261102T001630+0800/backup",
+  "old_cutoffs": {
+    "90%": {
+      "threshold": 0.6588639215050542
+    },
+    "95%": {
+      "threshold": 0.8109634266266998
+    },
+    "98%": {
+      "threshold": 0.9513346369897266
+    }
+  },
+  "new_cutoffs": {
+    "90%": {
+      "threshold": 0.65886392
+    },
+    "95%": {
+      "threshold": 0.81096343
+    },
+    "98%": {
+      "threshold": 0.95133464
+    }
+  },
+  "step3_sha256": "a35172d2b67c382299a45768ed2fd090f1cb3abf08b6ab79adf3c3a5de2250d0",
+  "model_sha256": "1dc20cf2efb53c97927265096d77777bbf3f47a7d7c277516c89d40382b50f80",
+  "model_estimators_joblib_hash_before_after": "a2436173fc2c87701737814f79ce48a0",
+  "model_parameters_unchanged": true,
+  "prediction_files_unchanged": true,
+  "report_files_unchanged": true,
+  "report_checks": {
+    "outer": {
+      "n": 220,
+      "AUC": 0.910503,
+      "all_saved_report_fields_match_recomputation": true
+    },
+    "test": {
+      "n": 95,
+      "AUC": 0.932701,
+      "all_saved_report_fields_match_recomputation": true
+    }
+  },
+  "GLRHD0565": {
+    "saved_probability": 0.65886392,
+    "cutoff": 0.65886392,
+    "positive_under_greater_equal": true
+  },
+  "protected_original_files_unchanged": 130,
+  "model_fits": 0,
+  "predictions_performed": 0,
+  "independent_predictions_performed": 0,
+  "backup_sha256": {
+    "step3.py": "0dddc2e8a3919c0824c368ae09ee029e245622f85700977b2331d926f29d7c14",
+    "hcc_cutoffs.json": "47d0d737d30f9e8c4de577bac16a466c3efedf0c23f3298ea757b42d23404475",
+    "model.hcc.pkl": "fc732d5d89d32bcd3127558ae59c4cf0942d2182842f82a61a84bb1250d96211",
+    "hcc_report_outer.csv": "46218067adf7ca5468be5940f5dbbd77f3c5e4a19a12b060b051800a1ad6c9e2",
+    "hcc_report_test.csv": "6076a9bab66e734ebd52692c973dc3b4f9366b39df6aea61af69a56d368f5efa"
+  },
+  "unchanged_outputs_sha256": {
+    "results/4_Classification/hcc_feature_count_scan_predictions.csv": "ea2036684dcab7fc2e8df61737bc06616cef2bdcd07b8dbe99d0547702a9a179",
+    "results/4_Classification/hcc_feature_count_scan.csv": "585cb56682040168384d4ec609c0c51ecd670d095e99a6505a78769ba20adb06",
+    "results/4_Classification/hcc_feature_count_scan_fold_auc.csv": "97be8bbe6ad89338bb57b6fe9f06bc57dcd9dd35b8deb1cf61b2c955c4b063a5",
+    "results/4_Classification/hcc_prediction_outer.csv": "cc0a77529b10e1756f0d73baf5a5b03c198793a8ede8b42046bb8ecf55eb7287",
+    "results/4_Classification/hcc_prediction_test.csv": "66feb41c8d76c5da03c294be8a12b1f34a807b61a237d5fbeb83d5bc905dc524",
+    "results/4_Classification/hcc_report_outer.csv": "46218067adf7ca5468be5940f5dbbd77f3c5e4a19a12b060b051800a1ad6c9e2",
+    "results/4_Classification/hcc_report_test.csv": "6076a9bab66e734ebd52692c973dc3b4f9366b39df6aea61af69a56d368f5efa",
+    "results/4_Classification/hcc_model_params.json": "9d8fb271af7936d728d1a69e6a0d311f85086ec67d4c56116c844d9c088fe599"
+  }
+}

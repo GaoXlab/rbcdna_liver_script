@@ -1,0 +1,5 @@
+OOF top-1: {'combination_id': 'PCA_LASSO[lr+xgbm]', 'top_feature': 400, 'n_pcas': 10, 'oof_auc': 0.9105032083755488}
+voting
+OUTER: {'type': 'OUTER', 'AUC': 0.910503, 'AUC-ALL': 0.910503, 'AUC-AA': 0.910503, '90%': {'sens': 0.755, 'sens-AA': 0.755, 'spec': 0.905}, '95%': {'sens': 0.681, 'sens-AA': 0.681, 'spec': 0.952}, '98%': {'sens': 0.543, 'sens-AA': 0.543, 'spec': 0.984}, 'top_feature': 400, 'n_pcas': 10}
+TEST: {'type': 'TEST', 'AUC': 0.932701, 'AUC-ALL': 0.932701, 'AUC-AA': 0.932701, '90%': {'sens': 0.854, 'sens-AA': 0.854, 'spec': 0.926}, '95%': {'sens': 0.756, 'sens-AA': 0.756, 'spec': 0.944}, '98%': {'sens': 0.488, 'sens-AA': 0.488, 'spec': 0.981}, 'top_feature': 400, 'n_pcas': 10}
+Elapsed: 0:00:03.061579

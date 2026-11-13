@@ -1,0 +1,149 @@
+Fold 1: train=176, validation=44
+Fold 2: train=176, validation=44
+Fold 3: train=176, validation=44
+Fold 4: train=176, validation=44
+Fold 5: train=176, validation=44
+top_feature=100, PC=NA, RAW[lr+xgbm], OOF AUC=0.833924
+top_feature=100, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.872509
+top_feature=100, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.880361
+top_feature=100, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.880530
+top_feature=100, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.875549
+top_feature=100, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.870567
+top_feature=100, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.860520
+top_feature=200, PC=NA, RAW[lr+xgbm], OOF AUC=0.866177
+top_feature=200, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.887960
+top_feature=200, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.891169
+top_feature=200, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.890240
+top_feature=200, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.887538
+top_feature=200, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.890578
+top_feature=200, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.882219
+top_feature=300, PC=NA, RAW[lr+xgbm], OOF AUC=0.871665
+top_feature=300, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.888720
+top_feature=300, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.890662
+top_feature=300, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.887538
+top_feature=300, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.885174
+top_feature=300, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.883401
+top_feature=300, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.883907
+top_feature=400, PC=NA, RAW[lr+xgbm], OOF AUC=0.866768
+top_feature=400, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.910503
+top_feature=400, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.895052
+top_feature=400, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.891675
+top_feature=400, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.884414
+top_feature=400, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.895728
+top_feature=400, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.877660
+top_feature=500, PC=NA, RAW[lr+xgbm], OOF AUC=0.869470
+top_feature=500, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.882050
+top_feature=500, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.874198
+top_feature=500, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.882894
+top_feature=500, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.878757
+top_feature=500, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.883316
+top_feature=500, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.887116
+top_feature=600, PC=NA, RAW[lr+xgbm], OOF AUC=0.874113
+top_feature=600, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.888973
+top_feature=600, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.887031
+top_feature=600, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.881543
+top_feature=600, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.879264
+top_feature=600, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.881206
+top_feature=600, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.883401
+top_feature=700, PC=NA, RAW[lr+xgbm], OOF AUC=0.879939
+top_feature=700, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.885174
+top_feature=700, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.889564
+top_feature=700, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.878926
+top_feature=700, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.874029
+top_feature=700, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.868710
+top_feature=700, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.873100
+top_feature=800, PC=NA, RAW[lr+xgbm], OOF AUC=0.887454
+top_feature=800, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.887538
+top_feature=800, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.883823
+top_feature=800, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.879601
+top_feature=800, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.871918
+top_feature=800, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.871918
+top_feature=800, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.866261
+top_feature=900, PC=NA, RAW[lr+xgbm], OOF AUC=0.869807
+top_feature=900, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.886187
+top_feature=900, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.890915
+top_feature=900, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.871327
+top_feature=900, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.871918
+top_feature=900, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.872340
+top_feature=900, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.870230
+top_feature=1000, PC=NA, RAW[lr+xgbm], OOF AUC=0.875380
+top_feature=1000, PC=10, PCA_LASSO[lr+xgbm], OOF AUC=0.876815
+top_feature=1000, PC=20, PCA_LASSO[lr+xgbm], OOF AUC=0.867781
+top_feature=1000, PC=30, PCA_LASSO[lr+xgbm], OOF AUC=0.859422
+top_feature=1000, PC=40, PCA_LASSO[lr+xgbm], OOF AUC=0.858831
+top_feature=1000, PC=50, PCA_LASSO[lr+xgbm], OOF AUC=0.866768
+top_feature=1000, PC=60, PCA_LASSO[lr+xgbm], OOF AUC=0.869892
+Saved: /storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_models/results/4_Classification/hcc_feature_count_scan.csv
+Saved: /storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_models/results/4_Classification/hcc_feature_count_scan_predictions.csv
+Saved: /storage/gaoxiaofeiLab/yaoxingyun/work_dir/ForManu_hcc_2610/Human_models/results/4_Classification/hcc_feature_count_scan_fold_auc.csv
+   family     combination_id  top_feature npca  n_pcas  n_samples      AUC  mean_fold_auc  std_fold_auc  min_fold_auc  max_fold_auc   lr_auc  xgbm_auc
+PCA_LASSO PCA_LASSO[lr+xgbm]          400   10      10        220 0.910503       0.913294      0.031006      0.867521      0.938947 0.906619  0.888382
+PCA_LASSO PCA_LASSO[lr+xgbm]          400   50      50        220 0.895728       0.895509      0.038576      0.833333      0.928421 0.882219  0.874536
+PCA_LASSO PCA_LASSO[lr+xgbm]          400   20      20        220 0.895052       0.896753      0.043808      0.826923      0.928421 0.886272  0.877913
+PCA_LASSO PCA_LASSO[lr+xgbm]          400   30      30        220 0.891675       0.890865      0.041124      0.829060      0.932632 0.885343  0.878588
+PCA_LASSO PCA_LASSO[lr+xgbm]          200   20      20        220 0.891169       0.896703      0.057204      0.809829      0.951579 0.890324  0.875971
+PCA_LASSO PCA_LASSO[lr+xgbm]          900   20      20        220 0.890915       0.893448      0.053279      0.827368      0.945263 0.889986  0.875718
+PCA_LASSO PCA_LASSO[lr+xgbm]          300   20      20        220 0.890662       0.892951      0.044546      0.822650      0.934737 0.889480  0.868034
+PCA_LASSO PCA_LASSO[lr+xgbm]          200   50      50        220 0.890578       0.889143      0.051190      0.816239      0.934737 0.883485  0.877575
+PCA_LASSO PCA_LASSO[lr+xgbm]          200   30      30        220 0.890240       0.891260      0.052488      0.820513      0.953684 0.886609  0.873776
+PCA_LASSO PCA_LASSO[lr+xgbm]          700   20      20        220 0.889564       0.886698      0.041662      0.844017      0.930526 0.886018  0.866261
+PCA_LASSO PCA_LASSO[lr+xgbm]          600   10      10        220 0.888973       0.889966      0.051867      0.809829      0.945263 0.884161  0.866346
+PCA_LASSO PCA_LASSO[lr+xgbm]          300   10      10        220 0.888720       0.888288      0.050382      0.811966      0.932632 0.884752  0.872763
+PCA_LASSO PCA_LASSO[lr+xgbm]          200   10      10        220 0.887960       0.891248      0.061860      0.816239      0.953684 0.883063  0.878588
+PCA_LASSO PCA_LASSO[lr+xgbm]          800   10      10        220 0.887538       0.890877      0.052504      0.833333      0.947368 0.883570  0.865164
+PCA_LASSO PCA_LASSO[lr+xgbm]          200   40      40        220 0.887538       0.887056      0.046554      0.822650      0.938947 0.883316  0.871412
+PCA_LASSO PCA_LASSO[lr+xgbm]          300   30      30        220 0.887538       0.884964      0.038314      0.826923      0.926316 0.884330  0.862884
+      RAW       RAW[lr+xgbm]          800   NA       0        220 0.887454       0.891789      0.035311      0.854737      0.926316 0.864742  0.883739
+PCA_LASSO PCA_LASSO[lr+xgbm]          500   60      60        220 0.887116       0.888508      0.020401      0.858947      0.915789 0.888213  0.852077
+PCA_LASSO PCA_LASSO[lr+xgbm]          600   20      20        220 0.887031       0.886704      0.031958      0.846154      0.922105 0.874958  0.867106
+PCA_LASSO PCA_LASSO[lr+xgbm]          900   10      10        220 0.886187       0.887025      0.062378      0.811966      0.949474 0.878842  0.874536
+PCA_LASSO PCA_LASSO[lr+xgbm]          700   10      10        220 0.885174       0.882318      0.065177      0.786325      0.945263 0.882725  0.859338
+PCA_LASSO PCA_LASSO[lr+xgbm]          300   40      40        220 0.885174       0.883700      0.048102      0.826923      0.924211 0.878757  0.864488
+PCA_LASSO PCA_LASSO[lr+xgbm]          400   40      40        220 0.884414       0.884511      0.042149      0.816239      0.917895 0.878251  0.871834
+PCA_LASSO PCA_LASSO[lr+xgbm]          300   60      60        220 0.883907       0.880734      0.050194      0.820513      0.932632 0.880361  0.856890
+PCA_LASSO PCA_LASSO[lr+xgbm]          800   20      20        220 0.883823       0.889652      0.040963      0.846154      0.943158 0.875127  0.869048
+PCA_LASSO PCA_LASSO[lr+xgbm]          300   50      50        220 0.883401       0.881570      0.050931      0.818376      0.926316 0.879770  0.862378
+PCA_LASSO PCA_LASSO[lr+xgbm]          600   60      60        220 0.883401       0.878132      0.049138      0.794872      0.915789 0.885934  0.854188
+PCA_LASSO PCA_LASSO[lr+xgbm]          500   50      50        220 0.883316       0.885561      0.016690      0.858947      0.905263 0.879855  0.855708
+PCA_LASSO PCA_LASSO[lr+xgbm]          500   30      30        220 0.882894       0.888062      0.031848      0.848421      0.928421 0.886103  0.856214
+PCA_LASSO PCA_LASSO[lr+xgbm]          200   60      60        220 0.882219       0.879477      0.041706      0.822650      0.928421 0.880530  0.868372
+PCA_LASSO PCA_LASSO[lr+xgbm]          500   10      10        220 0.882050       0.887044      0.045990      0.818376      0.936842 0.884330  0.856467
+PCA_LASSO PCA_LASSO[lr+xgbm]          600   30      30        220 0.881543       0.879044      0.038515      0.818376      0.920000 0.881543  0.862293
+PCA_LASSO PCA_LASSO[lr+xgbm]          600   50      50        220 0.881206       0.879911      0.036260      0.826923      0.915789 0.880024  0.849882
+PCA_LASSO PCA_LASSO[lr+xgbm]          100   30      30        220 0.880530       0.881928      0.059058      0.797009      0.955789 0.871158  0.870145
+PCA_LASSO PCA_LASSO[lr+xgbm]          100   20      20        220 0.880361       0.888313      0.051142      0.820513      0.955789 0.870990  0.873438
+      RAW       RAW[lr+xgbm]          700   NA       0        220 0.879939       0.883820      0.029392      0.842105      0.917895 0.864911  0.863813
+PCA_LASSO PCA_LASSO[lr+xgbm]          800   30      30        220 0.879601       0.878597      0.047272      0.809829      0.932632 0.874704  0.864235
+PCA_LASSO PCA_LASSO[lr+xgbm]          600   40      40        220 0.879264       0.879886      0.039129      0.818376      0.909474 0.882388  0.853766
+PCA_LASSO PCA_LASSO[lr+xgbm]          700   30      30        220 0.878926       0.872646      0.051216      0.790598      0.917895 0.879433  0.854188
+PCA_LASSO PCA_LASSO[lr+xgbm]          500   40      40        220 0.878757       0.882174      0.022569      0.846316      0.905263 0.877744  0.856636
+PCA_LASSO PCA_LASSO[lr+xgbm]          400   60      60        220 0.877660       0.875574      0.058798      0.784188      0.928421 0.865839  0.865670
+PCA_LASSO PCA_LASSO[lr+xgbm]         1000   10      10        220 0.876815       0.878227      0.053166      0.823158      0.945263 0.867528  0.861111
+PCA_LASSO PCA_LASSO[lr+xgbm]          100   40      40        220 0.875549       0.880696      0.057357      0.807692      0.945263 0.853175  0.873438
+      RAW       RAW[lr+xgbm]         1000   NA       0        220 0.875380       0.874475      0.035715      0.831579      0.903158 0.868203  0.866261
+PCA_LASSO PCA_LASSO[lr+xgbm]          500   20      20        220 0.874198       0.871471      0.043989      0.820513      0.922105 0.879095  0.851993
+      RAW       RAW[lr+xgbm]          600   NA       0        220 0.874113       0.880401      0.030474      0.846316      0.911579 0.855032  0.864657
+PCA_LASSO PCA_LASSO[lr+xgbm]          700   40      40        220 0.874029       0.873174      0.041550      0.826923      0.920000 0.874536  0.852246
+PCA_LASSO PCA_LASSO[lr+xgbm]          700   60      60        220 0.873100       0.874010      0.040868      0.824786      0.924211 0.874958  0.853090
+PCA_LASSO PCA_LASSO[lr+xgbm]          100   10      10        220 0.872509       0.873526      0.062567      0.803419      0.947368 0.867106  0.861955
+PCA_LASSO PCA_LASSO[lr+xgbm]          900   50      50        220 0.872340       0.878258      0.035166      0.837607      0.915789 0.870905  0.855792
+PCA_LASSO PCA_LASSO[lr+xgbm]          900   40      40        220 0.871918       0.875751      0.033697      0.835789      0.909474 0.871749  0.856130
+PCA_LASSO PCA_LASSO[lr+xgbm]          800   50      50        220 0.871918       0.875707      0.040940      0.829060      0.930526 0.876309  0.852668
+PCA_LASSO PCA_LASSO[lr+xgbm]          800   40      40        220 0.871918       0.874004      0.042401      0.822650      0.922105 0.872509  0.859507
+      RAW       RAW[lr+xgbm]          300   NA       0        220 0.871665       0.877932      0.024490      0.840000      0.903158 0.857058  0.859760
+PCA_LASSO PCA_LASSO[lr+xgbm]          900   30      30        220 0.871327       0.870214      0.040001      0.822650      0.911579 0.871665  0.857312
+PCA_LASSO PCA_LASSO[lr+xgbm]          100   50      50        220 0.870567       0.875650      0.053432      0.809829      0.932632 0.854610  0.862800
+PCA_LASSO PCA_LASSO[lr+xgbm]          900   60      60        220 0.870230       0.874016      0.040553      0.826923      0.913684 0.864995  0.854272
+PCA_LASSO PCA_LASSO[lr+xgbm]         1000   60      60        220 0.869892       0.873287      0.033952      0.818947      0.903158 0.867866  0.855285
+      RAW       RAW[lr+xgbm]          900   NA       0        220 0.869807       0.871987      0.014864      0.852564      0.892632 0.864573  0.852837
+      RAW       RAW[lr+xgbm]          500   NA       0        220 0.869470       0.870812      0.036329      0.808421      0.896842 0.851655  0.864742
+PCA_LASSO PCA_LASSO[lr+xgbm]          700   50      50        220 0.868710       0.865985      0.036717      0.816239      0.909474 0.869216  0.852077
+PCA_LASSO PCA_LASSO[lr+xgbm]         1000   20      20        220 0.867781       0.866035      0.044961      0.808421      0.917895 0.873691  0.851233
+      RAW       RAW[lr+xgbm]          400   NA       0        220 0.866768       0.872018      0.044141      0.802105      0.911579 0.853259  0.858494
+PCA_LASSO PCA_LASSO[lr+xgbm]         1000   50      50        220 0.866768       0.870013      0.037098      0.808421      0.898947 0.876224  0.843381
+PCA_LASSO PCA_LASSO[lr+xgbm]          800   60      60        220 0.866261       0.868065      0.043617      0.807692      0.917895 0.868203  0.848024
+      RAW       RAW[lr+xgbm]          200   NA       0        220 0.866177       0.874161      0.024257      0.844211      0.911579 0.840594  0.861196
+PCA_LASSO PCA_LASSO[lr+xgbm]          100   60      60        220 0.860520       0.865545      0.050835      0.809829      0.930526 0.842283  0.858409
+PCA_LASSO PCA_LASSO[lr+xgbm]         1000   30      30        220 0.859422       0.866877      0.040469      0.816842      0.913684 0.857565  0.844647
+PCA_LASSO PCA_LASSO[lr+xgbm]         1000   40      40        220 0.858831       0.864810      0.038992      0.806316      0.905263 0.868541  0.839919
+      RAW       RAW[lr+xgbm]          100   NA       0        220 0.833924       0.842035      0.016217      0.818947      0.856842 0.789176  0.853766

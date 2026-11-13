@@ -1,0 +1,2 @@
+type,AUC,AUC-ALL,AUC-AA,top_feature,n_pcas,90%.sens,90%.sens-AA,90%.spec,95%.sens,95%.sens-AA,95%.spec,98%.sens,98%.sens-AA,98%.spec
+TEST,0.932701,0.932701,0.932701,400,10,0.854,0.854,0.926,0.756,0.756,0.944,0.488,0.488,0.981
