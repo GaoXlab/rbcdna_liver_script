@@ -33,7 +33,6 @@ def message_to_feishu(message):
             f.write(f"[{job_id}@{short_hostname}] {url_encoded_msg}\n")
         return
 
-    url = "https://open.feishu.cn/open-apis/bot/v2/hook/9e70cd10-cbdc-4e05-ad85-14d29d74f9f5"
     data = {
         "msg_type": "text",
         "content": {"text": formatted_message}
